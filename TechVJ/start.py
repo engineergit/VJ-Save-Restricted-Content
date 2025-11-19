@@ -13,6 +13,8 @@ from database.db import db
 from TechVJ.strings import HELP_TXT
 from bot import TechVJUser
 
+import utils.transport
+import utils.session
 class batch_temp(object):
     IS_BATCH = {}
 
